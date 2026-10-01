@@ -1,5 +1,5 @@
 **Wiki**
-*[Home]
+*Home
 
 **Getting Started**
-*[Installing]
+*Installing
