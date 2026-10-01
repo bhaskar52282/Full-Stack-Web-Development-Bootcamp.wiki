@@ -1,1 +1,1 @@
-<h1>–<h6> HTML section heading elements
+<h1> .. <h6> HTML section heading elements
