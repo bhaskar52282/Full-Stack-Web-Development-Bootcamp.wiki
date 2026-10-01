@@ -1,1 +1,0 @@
-Heading tags are from <h1> to <h6>
